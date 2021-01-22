@@ -1,0 +1,2 @@
+### [Affine cipher - Wiki](https://en.wikipedia.org/wiki/Affine_cipher#:~:text=The%20affine%20cipher%20is%20a,converted%20back%20to%20a%20letter.)
+### [affine.py](https://github.com/r3yc0n1c/project-Oreki/blob/main/affine.py)
